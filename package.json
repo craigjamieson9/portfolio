@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-acceptance-test",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^25.2.3",
+    "js-yaml": "^4.1.0",
+    "typescript": "^5.0.0"
+  }
+}
